@@ -1,0 +1,1 @@
+// auth in javascript and the use of localStorage ;
